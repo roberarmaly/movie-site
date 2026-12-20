@@ -77,3 +77,11 @@
   font-size: 13px;
   color: var(--muted);
 }
+
+.actor-card--clickable {
+  cursor: pointer;
+}
+
+.actor-card--selected {
+  outline: 3px solid var(--accent, #f5c518);
+}

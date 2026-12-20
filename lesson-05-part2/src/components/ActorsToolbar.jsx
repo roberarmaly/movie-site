@@ -1,23 +1,50 @@
 import "./SearchBar.css";
 
-function ActorsToolbar() {
+function ActorsToolbar({
+  query,
+  onQueryChange,
+  country,
+  countries,
+  onCountryChange,
+  sortBy,
+  onSortChange,
+}) {
   return (
     <div className="search-bar">
       <label className="search-bar__field search-bar__field--grow">
         <span className="search-bar__label">חיפוש</span>
-        <input className="search-bar__input" type="text" placeholder="שם השחקן..." />
+        <input
+          className="search-bar__input"
+          type="text"
+          placeholder="שם השחקן..."
+          value={query}
+          onChange={e => onQueryChange(e.target.value)}
+        />
       </label>
 
       <label className="search-bar__field">
         <span className="search-bar__label">מדינה</span>
-        <select className="search-bar__input">
+        <select
+          className="search-bar__input"
+          value={country}
+          onChange={e => onCountryChange(e.target.value)}
+        >
           <option value="all">כל המדינות</option>
+          {countries.map(c => (
+            <option key={c} value={c}>
+              {c}
+            </option>
+          ))}
         </select>
       </label>
 
       <label className="search-bar__field">
         <span className="search-bar__label">מיון</span>
-        <select className="search-bar__input">
+        <select
+          className="search-bar__input"
+          value={sortBy}
+          onChange={e => onSortChange(e.target.value)}
+        >
           <option value="name">לפי שם</option>
           <option value="age">לפי גיל</option>
           <option value="popularity">לפי פופולריות</option>
