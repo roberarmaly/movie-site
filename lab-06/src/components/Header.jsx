@@ -16,9 +16,6 @@ function Header() {
           <NavLink className="header__link" to="/actors">
             שחקנים
           </NavLink>
-          <NavLink className="header__link" to="/genres">
-            ז׳אנרים
-          </NavLink>
           <NavLink className="header__link" to="/my-list">
             הרשימה שלי
           </NavLink>
