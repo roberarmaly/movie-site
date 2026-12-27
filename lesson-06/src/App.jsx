@@ -6,6 +6,7 @@ import HomePage from "./pages/HomePage.jsx";
 import ActorsPage from "./pages/ActorsPage.jsx";
 import AboutPage from "./pages/AboutPage.jsx";
 import { movies } from "./data/movies.js";
+import GenresPage from "./pages/GenresPage.jsx";
 
 function App() {
   const [movieList, setMovieList] = useState(movies);
