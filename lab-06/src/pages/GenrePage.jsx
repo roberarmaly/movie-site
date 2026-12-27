@@ -1,5 +1,6 @@
 import { Link, useParams } from "react-router";
 import MovieList from "../components/MovieList.jsx";
+import GenresNav from "../components/GenresNav.jsx";
 
 function GenrePage({ movies }) {
   const { name } = useParams();
@@ -19,6 +20,7 @@ function GenrePage({ movies }) {
 
   return (
     <>
+      <GenresNav movies={movies} />
       <section className="page__intro">
         <h1>{name}</h1>
         <p>
